@@ -1,0 +1,14 @@
+╔═══════════════════════════════════════════════════════════════════╗
+║                                                                   ║
+║   🚀 Welcome to Spring Shell Native CLI!                          ║
+║                                                                   ║
+║   This application demonstrates:                                  ║
+║   • Spring Shell command framework                                ║
+║   • Command availability conditions                               ║
+║   • GraalVM native image compilation                              ║
+║   • RuntimeHints for native image support                         ║
+║                                                                   ║
+║   Type 'help' to see available commands                           ║
+║   Type 'exit' or 'quit' to leave                                  ║
+║                                                                   ║
+╚═══════════════════════════════════════════════════════════════════╝
